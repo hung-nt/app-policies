@@ -57,8 +57,10 @@ provides to developers (such as order number, product, price and country), which
 accounting, refunds and support.</p>
 
 <h2>Web version (free preview)</h2>
-<p>The web version stores your map in your browser's local storage on your device; it is not
-uploaded anywhere. To learn how many people use the preview and which features interest them, it
+<p>The web version stores your map, notes and memory photos in your browser's storage on your device
+(local storage and IndexedDB); they are not uploaded anywhere. Memory photos you add are downscaled in
+the browser before being saved. The photo scan reads only the GPS position inside the photos you
+choose, on your device, to find places; the photos themselves are not saved or uploaded. To learn how many people use the preview and which features interest them, it
 uses <a href="https://www.goatcounter.com/">GoatCounter</a>, a privacy-friendly analytics service
 that sets no cookies and does not track you across sites. It counts page views and simple anonymous
 events such as "a place was marked on the Vietnam map" or "the photo scan feature was tapped" — never
@@ -120,7 +122,10 @@ cửa hàng cung cấp cho nhà phát triển (mã đơn, sản phẩm, giá, qu
 tiền và hỗ trợ.</p>
 
 <h2>Bản web (dùng thử miễn phí)</h2>
-<p>Bản web lưu bản đồ của bạn trong bộ nhớ của trình duyệt trên máy bạn, không tải lên đâu cả. Để
+<p>Bản web lưu bản đồ, ghi chú và ảnh kỷ niệm trong bộ nhớ của trình duyệt trên máy bạn (local storage
+và IndexedDB), không tải lên đâu cả. Ảnh kỷ niệm được thu nhỏ ngay trong trình duyệt trước khi lưu.
+Tính năng quét ảnh chỉ đọc vị trí GPS trong những ảnh bạn chọn, ngay trên máy bạn, để tìm địa danh;
+bản thân ảnh không được lưu lại hay tải lên. Để
 biết có bao nhiêu người dùng thử và họ quan tâm tính năng nào, bản web dùng
 <a href="https://www.goatcounter.com/">GoatCounter</a> — dịch vụ đếm truy cập tôn trọng quyền riêng
 tư, không dùng cookie và không theo dõi bạn giữa các trang web. Nó chỉ đếm lượt xem trang và các sự
